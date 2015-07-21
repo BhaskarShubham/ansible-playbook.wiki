@@ -54,8 +54,11 @@ Install RPM file `httpd-2.2.15-39.el6.centos.x86_64.rpm` present in `/root/JCPbi
 `rpm -i  httpd-2.2.15-39.el6.centos.x86_64.rpm` this will install to its default location `/etc/httpd`.
 
 Make following changes in /etc/httpd/conf/httpd.conf file-
+
 Search for `ServerTokens` and set to `Prod`
+
 Search for `IfModule prefork.c` and set `MaxClients  500`.
+
 Search for `ServerSignature` ans set it to `Off`.
 
 Set following at the end of the file -
